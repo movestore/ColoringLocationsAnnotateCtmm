@@ -27,7 +27,7 @@ The added values to the data do not correspond always the lables in the plots, p
 
 By default the size of each location is the location-error radius. If all (most) points are very small, or the error circles cover the plot and it is difficult to interpret, try setting the setting `Plot error circles if present in the data` to `False`.
 
-Find in this [cheat-sheet][ctmm_cheat_sheet.pdf] several examples of tracks colored by time of different types of
+Find in this [cheat-sheet](ctmm_cheat_sheet.pdf) several examples of tracks colored by time of different types of
 movement tracks and their interpretation, specially focusing on the calculation of
 home ranges (AKDEs).
 
