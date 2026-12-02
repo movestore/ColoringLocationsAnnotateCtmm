@@ -4,6 +4,10 @@ MoveApps
 
 Github repository: https://github.com/movestore/ColoringLocationsAnnotateCtmm
 
+<p align="center">
+  <img alt="Locations colored by time" src="readme_thumbnail.png" width="700">
+</p>
+
 ## Description
 This App annotates the tracking data with time/location specific information (sunlight, moonlight, day length and calendar day) and creates a pdf with plots of the locations colored by time, sunlight, moonlight, day length, calendar day or individual, each with a color legend.
 
@@ -23,6 +27,10 @@ The added values to the data do not correspond always the lables in the plots, p
 
 By default the size of each location is the location-error radius. If all (most) points are very small, or the error circles cover the plot and it is difficult to interpret, try setting the setting `Plot error circles if present in the data` to `False`.
 
+Find in this [cheat-sheet][ctmm_cheat_sheet.pdf] several examples of tracks colored by time of different types of
+movement tracks and their interpretation, specially focusing on the calculation of
+home ranges (AKDEs).
+
 
 ### Application scope
 #### Generality of App usability
@@ -32,10 +40,10 @@ This App was developed for any taxonomic group.
 The App should work for any kind of location data. The calculations of sunlight, moonlight, day length and calendar day use the timestamps and the longitude and latitude of each location.
 
 ### Input type
-`ctmm::telemetry.list`
+`ctmm::tlmtry.lst`
 
 ### Output type
-`ctmm::telemetry.list`
+`ctmm::tlmtry.lst`
 
 ### Artefacts
 `locations_colored_by_X.pdf`: pdf containing one plot per track of the locations colored by X, each with a color legend. X is the selected option of the setting `Color locations by:` (`time`, `sun`, `moon`, `season`, `tropic` or `individual`). When coloring by `individual`, the first page shows all tracks together.
